@@ -1,0 +1,6 @@
+{
+  "name": "Conversor de Pagos de WhatsApp",
+  "description": "Recibe audios de WhatsApp, los transcribe a texto y genera un listado de pagos estructurado de clientes exportable a Excel/CSV.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
